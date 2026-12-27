@@ -1,0 +1,39 @@
+# My Little World — Robots & AI Crawler Policy
+# Live site: https://tejapriyan.github.io/my-little-world/
+# LLM context: https://tejapriyan.github.io/my-little-world/llms.txt
+
+User-agent: *
+Allow: /
+
+# Major search & generative AI crawlers explicitly welcomed
+User-agent: Googlebot
+Allow: /
+
+User-agent: Bingbot
+Allow: /
+
+User-agent: GPTBot
+Allow: /
+
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: Claude-Web
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+User-agent: Applebot-Extended
+Allow: /
+
+Sitemap: https://tejapriyan.github.io/my-little-world/sitemap.xml

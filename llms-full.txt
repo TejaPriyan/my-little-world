@@ -1,0 +1,92 @@
+# My Little World — Complete Guide & Reference
+
+> My Little World is a free, open-source interactive 3D WebGL crayon storybook and sandbox by Teja Priyan. A child's crayon drawing draws itself stroke by stroke on textured paper, stands up like a pop-up book, folds into a tiny playable 3D planet, and zooms continuously across nine cosmic scales — from an artist's desk to the entire universe — before looping back through the glint in the drawn sun's eye.
+
+- **Website:** https://tejapriyan.github.io/my-little-world/
+- **GitHub Repository:** https://github.com/TejaPriyan/my-little-world
+- **License:** MIT
+- **Languages:** English (`en`, globally accessible)
+
+---
+
+## The Nine Scales of the Infinite Loop
+
+My Little World connects nine spatial scales into one seamless circular zoom (`u` wraps modulo 9):
+
+1. **The drawing (`u = -3`)** — The finished crayon drawing on speckled paper.
+2. **Indoors (`u = -2`)** — Pulls back to show a small artist leaning over a wooden desk with crayons, a steaming mug, a window, and a sleeping orange cat.
+3. **Home (`u = -1`)** — Close-up view of the cottage, flower boxes, stepping stones, and picket fence.
+4. **My Little World (`u = 0`)** — The main playable 3D miniature planet (radius 7.5 units) with interactive house, tree, car, pond, butterflies, fireflies, birds, and weather.
+5. **A very small planet (`u = 1`)** — Orbital overview of the whole miniature globe.
+6. **The neighbourhood (`u = 2`)** — Seven stylized toon worlds orbiting the smiling crayon sun, featuring a live snapshot of your own customized planet with your current season, flowers, and added creations.
+7. **The galaxy (`u = 3`)** — A spiral galaxy of up to 30,000 stars with a glowing "you are here" ring.
+8. **Everything (`u = 4`)** — A 3D filamentary cosmic web of spiral, oval, and edge-on galaxies.
+9. **A glint in the sun's eye (`u = 5`)** — Pulling further back reveals that the entire universe rests inside the tiny white glint in the drawn sun's left eye, looping smoothly back to the original crayon page.
+
+---
+
+## Interactive World Features
+
+### Tappable Landmarks
+- **House:** Knocks on the door, swings it open, and a small friend waves hello. Windows glow warmly at night; in winter, snow settles on the roof and colorful eaves lights twinkle.
+- **Apple Tree:** Shakes the canopy and drops bouncing red apples in summer/autumn. Displays pink blossoms in spring, sheds drifting leaves in autumn/spring, and transforms into snow-dusted bare branches wrapped in twinkling fairy lights and a star topper in winter.
+- **Blue Car:** Honks and hops when tapped. Drives leisurely around the planet ring road on its own when idle, or switches to full manual driving with a 5-star collection quest.
+- **Grass & Ground:** Tapping open grass plants clusters of blooming wildflowers that sway and change palette with the seasons.
+- **Clouds & Weather:** Tapping a cloud (or pressing **Rain** / `R`) starts rain — or gentle snowfall in winter. Stopping a daytime rain shower after a few seconds brings out a seven-band rainbow across the sky.
+- **Sun & Moon:** Tap the sun to make it giggle; drag it anywhere in the sky to scrub smoothly through morning, golden sunset, and night (with shooting stars and fireflies). Tap the moon to skip back to morning.
+- **Pond:** Rippling water in warm seasons that freezes over in winter; ducks swim in loops around it.
+
+### 12 Addable 3D Toys (Saved Locally)
+Players can place up to 36 interactive 3D toys persisted in `localStorage`:
+- **Dog** — Walks around the planet, wags its tail, hops and barks when tapped.
+- **Cat** — Sits with a swishing tail, leaps and meows when tapped.
+- **Duck** — Swims on the pond, dives and quacks when tapped.
+- **Hot-Air Balloon** — Drifts above the planet and fires its burner to rise higher when tapped.
+- **Rocket** — Launches into orbit with smoke puffs and returns for a soft landing.
+- **Snowman** — Stands tall in winter, gently melts into a puddle in summer, chimes when tapped.
+- **UFO** — Circles overhead with flashing rim lights and a glowing tractor beam, spins fast on tap.
+- **Windmill** — Turns with the breeze (faster during rain) and boosts on tap.
+- **Friend** — Wanders the meadow and waves hello when tapped.
+- **Sky Whale** — Orbits high above the clouds and spouts water droplets with whale song.
+- **Castle** — Medieval stone fort with fluttering banners that launches celebration fireworks on tap.
+- **Dinosaur** — Friendly green brontosaur that strolls across the hills and roars on tap.
+
+---
+
+## Controls & Keyboard Shortcuts
+
+| Action | Mouse / Touch | Keyboard |
+|---|---|---|
+| Spin world or space | Drag canvas | — |
+| Interact with objects | Tap / click object | — |
+| Change time of day | Drag the sun | `N` (toggle day/night) |
+| Drive the car | Tap **Drive** + on-screen joystick | `WASD` or `Arrow Keys` |
+| Honk car horn | Tap car or **Honk** | `Space` (while driving) |
+| Zoom in / out | Scroll wheel, pinch, or zoom ladder | `+` / `=` (closer), `-` (farther) |
+| Cycle seasons | Tap season sticker | `E` |
+| Toggle rain / snow | Tap cloud or **Rain / Snow** | `R` |
+| Guided cosmic tour | Tap **Zoom out** | `T` |
+| Return home | Tap **Back home** | `H` |
+| Mute / unmute audio | Top-right speaker button | `M` |
+| Save PNG postcard | Top-right postcard button | `P` |
+| Help / replay / share | Top-right `?` button | `?` |
+| Close panel / stop drive | Tap outside / Stop button | `Esc` |
+
+---
+
+## Technical Architecture
+
+All source files live in `src/` and compile into a single standalone `index.html` via `python build.py`:
+
+- `src/page.html` — Responsive layout, crayon-sticker CSS, SEO/GEO structured data (JSON-LD), and Three.js CDN loader with automatic jsDelivr fallback.
+- `src/00-util.js` — Deterministic PRNG, easing curves, world-clock timers/tweens, and shared state `S`.
+- `src/10-crayon.js` — Procedural paper-grain bump field, wax-crayon pattern generator, polygon hatch shading, self-drawing timeline, indoor desk room scene, and sun's-eye zoom compositor.
+- `src/20-engine.js` — Three.js WebGL renderer, custom 4-step toon gradient ramp, boiling ink-outline vertex shader, smooth normal averaging, GPU disposal helper, and WebGL context-loss recovery.
+- `src/30-planet.js` — Deformable sheet-to-sphere mesh, ring road extrusion, pond, stepping stones, picket fence, mailbox, instanced grass tufts, and 460 instanced flowers.
+- `src/31-home.js` — Interactive 3D House, seasonal Apple Tree, and spherical-surface Car physics.
+- `src/32-sky.js` — Crayon sun & moon sprites, starfield, shooting stars, clouds, rain/snow particle systems, chimney smoke, fireflies, butterflies, birds, rainbow, fireworks, and falling leaves.
+- `src/33-things.js` — 12 procedural 3D toys with `localStorage` persistence and the 5-star driving quest.
+- `src/40-space.js` — Multi-scale offscreen compositing for the Solar System, Spiral Galaxy, and Cosmic Web with live planet synchronization and interactive orbit drag.
+- `src/50-sound.js` — Zero-asset Web Audio API synthesizer (generative pentatonic music box, ambient birds/crickets, rain bed, engine tone, and 20+ character/UI sound effects) with automatic background-tab pause.
+- `src/60-ui.js` — Sticker toolbar, zoom ladder, toy picker, help/replay/share modal, steering stick, and composite PNG postcard exporter.
+- `src/90-main.js` — Main loop, camera choreography, input handling, wake-up sequence, and replay flow.
