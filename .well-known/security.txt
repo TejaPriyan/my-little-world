@@ -1,0 +1,5 @@
+Contact: https://github.com/TejaPriyan/my-little-world/security/advisories/new
+Expires: 2027-12-31T23:59:59.000Z
+Preferred-Languages: en
+Canonical: https://mylittleworld1.vercel.app/.well-known/security.txt
+Policy: https://mylittleworld1.vercel.app/SECURITY.md

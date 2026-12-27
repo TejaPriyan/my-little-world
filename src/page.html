@@ -1,15 +1,26 @@
 <!doctype html>
+<!--
+  My Little World — https://mylittleworld1.vercel.app/
+  Copyright (c) 2026 Teja Priyan. All Rights Reserved.
+  Unauthorized copying, mirroring, scraping, redistribution, or AI/ML training
+  of this website, source code, shaders, audio, or artwork is strictly prohibited.
+  License: https://mylittleworld1.vercel.app/LICENSE
+-->
 <html lang="en">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>My Little World — Interactive 3D Crayon Planet &amp; Cosmic Zoom</title>
-<meta name="description" content="My Little World is a free interactive 3D WebGL crayon drawing of a house, car, sun, and tree that wakes up into a tiny playable planet and zooms out to the whole universe.">
+<meta name="description" content="My Little World is an interactive 3D WebGL crayon drawing of a house, car, sun, and tree that wakes up into a tiny playable planet and zooms out to the whole universe.">
 <meta name="keywords" content="My Little World, interactive 3D planet, crayon drawing, WebGL art, Three.js experience, cosmic zoom, interactive storybook, browser game, creative sandbox, procedural audio">
 <meta name="author" content="Teja Priyan">
+<meta name="copyright" content="Copyright © 2026 Teja Priyan. All Rights Reserved.">
+<meta name="rights" content="All Rights Reserved. No copying, redistribution, mirroring, scraping, or AI training permitted.">
 <meta name="application-name" content="My Little World">
-<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+<meta name="robots" content="index, follow, noai, noimageai, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
 <meta name="googlebot" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+<meta name="tdm-reservation" content="1">
+<meta name="tdm-policy" content="https://mylittleworld1.vercel.app/LICENSE">
 <meta name="language" content="English">
 <meta name="distribution" content="global">
 <meta name="rating" content="general">
@@ -21,18 +32,18 @@
 <meta name="apple-mobile-web-app-title" content="My Little World">
 <meta name="apple-mobile-web-app-status-bar-style" content="default">
 
-<link rel="canonical" href="https://tejapriyan.github.io/my-little-world/">
-<link rel="alternate" hreflang="en" href="https://tejapriyan.github.io/my-little-world/">
-<link rel="alternate" hreflang="x-default" href="https://tejapriyan.github.io/my-little-world/">
-<link rel="alternate" type="text/plain" title="LLMs Context" href="https://tejapriyan.github.io/my-little-world/llms.txt">
+<link rel="canonical" href="https://mylittleworld1.vercel.app/">
+<link rel="alternate" hreflang="en" href="https://mylittleworld1.vercel.app/">
+<link rel="alternate" hreflang="x-default" href="https://mylittleworld1.vercel.app/">
+<link rel="license" href="https://mylittleworld1.vercel.app/LICENSE">
 <link rel="manifest" href="manifest.webmanifest">
 
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="My Little World">
 <meta property="og:title" content="My Little World — Interactive 3D Crayon Planet &amp; Cosmic Zoom">
 <meta property="og:description" content="Watch a child's crayon drawing draw itself, wake up into a playable 3D planet with four seasons and weather, then zoom all the way out to the universe and back into the sun's eye.">
-<meta property="og:url" content="https://tejapriyan.github.io/my-little-world/">
-<meta property="og:image" content="https://tejapriyan.github.io/my-little-world/og-image.png">
+<meta property="og:url" content="https://mylittleworld1.vercel.app/">
+<meta property="og:image" content="https://mylittleworld1.vercel.app/og-image.png">
 <meta property="og:image:type" content="image/png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
@@ -42,7 +53,7 @@
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="My Little World — Interactive 3D Crayon Planet &amp; Cosmic Zoom">
 <meta name="twitter:description" content="A crayon drawing that wakes up into a tiny playable 3D planet, lets you drive for stars and change the seasons, and zooms out to the whole universe.">
-<meta name="twitter:image" content="https://tejapriyan.github.io/my-little-world/og-image.png">
+<meta name="twitter:image" content="https://mylittleworld1.vercel.app/og-image.png">
 <meta name="twitter:image:alt" content="My Little World: interactive 3D crayon planet with a house, blue car, apple tree, and smiling sun">
 
 <link rel="icon" type="image/svg+xml" href="favicon.svg">
@@ -61,11 +72,18 @@
   "@graph": [
     {
       "@type": "WebSite",
-      "@id": "https://tejapriyan.github.io/my-little-world/#website",
-      "url": "https://tejapriyan.github.io/my-little-world/",
+      "@id": "https://mylittleworld1.vercel.app/#website",
+      "url": "https://mylittleworld1.vercel.app/",
       "name": "My Little World",
       "description": "An interactive 3D crayon drawing that wakes up into a tiny playable planet and zooms seamlessly out to the universe and back into the sun's eye.",
       "inLanguage": "en",
+      "copyrightYear": 2026,
+      "copyrightHolder": {
+        "@type": "Person",
+        "name": "Teja Priyan",
+        "url": "https://github.com/TejaPriyan"
+      },
+      "license": "https://mylittleworld1.vercel.app/LICENSE",
       "author": {
         "@type": "Person",
         "name": "Teja Priyan",
@@ -74,24 +92,28 @@
     },
     {
       "@type": "WebApplication",
-      "@id": "https://tejapriyan.github.io/my-little-world/#app",
+      "@id": "https://mylittleworld1.vercel.app/#app",
       "name": "My Little World",
-      "alternateName": ["House, car, sun, tree", "My Little World 3D"],
-      "url": "https://tejapriyan.github.io/my-little-world/",
-      "description": "A free browser-based interactive 3D storybook and WebGL sandbox where a child's crayon drawing of a house, car, sun, and tree folds into a living miniature planet with four seasons, weather, driving star-quest, addable toys, procedural Web Audio soundscape, and a 9-stage cosmic zoom loop.",
+      "url": "https://mylittleworld1.vercel.app/",
+      "description": "An interactive 3D storybook and WebGL sandbox where a child's crayon drawing of a house, car, sun, and tree folds into a living miniature planet with four seasons, weather, driving star-quest, addable toys, procedural Web Audio soundscape, and a 9-stage cosmic zoom loop.",
       "applicationCategory": "GameApplication",
       "operatingSystem": "Any",
       "browserRequirements": "Requires JavaScript and WebGL (gracefully falls back to 2D crayon art when WebGL is unavailable)",
       "inLanguage": "en",
-      "isAccessibleForFree": true,
       "offers": {
         "@type": "Offer",
         "price": "0",
         "priceCurrency": "USD"
       },
-      "image": "https://tejapriyan.github.io/my-little-world/og-image.png",
-      "screenshot": "https://tejapriyan.github.io/my-little-world/og-image.png",
-      "codeRepository": "https://github.com/TejaPriyan/my-little-world",
+      "copyrightYear": 2026,
+      "copyrightHolder": {
+        "@type": "Person",
+        "name": "Teja Priyan",
+        "url": "https://github.com/TejaPriyan"
+      },
+      "license": "https://mylittleworld1.vercel.app/LICENSE",
+      "image": "https://mylittleworld1.vercel.app/og-image.png",
+      "screenshot": "https://mylittleworld1.vercel.app/og-image.png",
       "author": {
         "@type": "Person",
         "name": "Teja Priyan",
@@ -104,15 +126,15 @@
         "Interactive sun dragging for real-time day, sunset, and starry night lighting",
         "Four animated seasons (spring blossoms, summer apples, autumn falling leaves, winter snow and fairy lights)",
         "Rain and snow weather with automatic post-shower rainbows",
-        "12 interactive 3D additions saved automatically to your browser (dog, cat, duck, hot-air balloon, rocket, snowman, UFO, windmill, friend, sky whale, castle with fireworks, dinosaur)",
+        "12 interactive 3D additions saved automatically to your browser",
         "9-stage seamless cosmic zoom loop from indoors and home to the solar system, galaxy, universe, and back into the sun's eye",
-        "Real-time Web Audio synthesized music box, birds, crickets, rain, and sound effects with zero external audio files",
+        "Real-time Web Audio synthesized music box, birds, crickets, rain, and sound effects",
         "One-click PNG postcard export from any view"
       ]
     },
     {
       "@type": "HowTo",
-      "@id": "https://tejapriyan.github.io/my-little-world/#howto",
+      "@id": "https://mylittleworld1.vercel.app/#howto",
       "name": "How to play My Little World",
       "description": "Explore, drive, customize, and zoom through the universe in My Little World.",
       "step": [
@@ -145,14 +167,14 @@
     },
     {
       "@type": "FAQPage",
-      "@id": "https://tejapriyan.github.io/my-little-world/#faq",
+      "@id": "https://mylittleworld1.vercel.app/#faq",
       "mainEntity": [
         {
           "@type": "Question",
           "name": "What is My Little World?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "My Little World is a free interactive 3D web experience where a child's crayon drawing of a house, car, sun, and tree comes alive, rolls into a playable miniature planet, and zooms seamlessly out to the solar system, galaxy, and universe before looping back into the sun's eye."
+            "text": "My Little World is an interactive 3D web experience where a child's crayon drawing of a house, car, sun, and tree comes alive, rolls into a playable miniature planet, and zooms seamlessly out to the solar system, galaxy, and universe before looping back into the sun's eye."
           }
         },
         {
@@ -173,14 +195,6 @@
         },
         {
           "@type": "Question",
-          "name": "What technologies power My Little World?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "My Little World is built with vanilla JavaScript, HTML5 Canvas 2D for procedural wax-crayon strokes, Three.js WebGL with custom toon and boiling ink-outline shaders for 3D rendering, and the Web Audio API for procedural music and sound effects."
-          }
-        },
-        {
-          "@type": "Question",
           "name": "Can I save a picture of my customized planet?",
           "acceptedAnswer": {
             "@type": "Answer",
@@ -189,10 +203,10 @@
         },
         {
           "@type": "Question",
-          "name": "Is My Little World free and does it require an account?",
+          "name": "Is My Little World free to play and does it require an account?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "My Little World is completely free, open source, and requires no sign-up or installation. Your added toys and sound preferences are stored locally in your browser."
+            "text": "My Little World is free to play directly in your browser with no sign-up or installation. Your added toys and sound preferences are saved locally on your device. All code, artwork, and website rights are reserved by Teja Priyan."
           }
         }
       ]
@@ -202,7 +216,6 @@
 </script>
 
 <style>
-/* Layout: one full-screen world; paper stickers float over it (caption top, tools bottom, zoom ladder right) */
 :root {
   padding: env(safe-area-inset-top, 0px) 0 env(safe-area-inset-bottom, 0px);
   --paper: #fdfbf4;
@@ -286,9 +299,10 @@ body { margin: 0; overflow: hidden; background: var(--paper); color: var(--ink);
 #askNote:empty { display: none; }
 
 #infoPanel p.lead { margin: 0 0 10px; font-size: 17px; line-height: 1.3; }
-#infoPanel ul { margin: 0 0 12px; padding-left: 18px; font-size: 16px; line-height: 1.38; }
+#infoPanel ul { margin: 0 0 10px; padding-left: 18px; font-size: 16px; line-height: 1.38; }
 #infoPanel li { margin: 3px 0; }
 #infoPanel kbd { font: 400 14px/1 var(--f-ui); background: var(--paper-2); border: 1.5px solid var(--ink); border-radius: 6px; padding: 1px 5px; }
+#infoPanel p.copy { margin: 10px 0 0; font-size: 14px; opacity: .78; }
 .info-actions { display: flex; flex-wrap: wrap; gap: 8px; }
 .info-actions .sticker { font-size: 17px; min-height: 38px; padding: 6px 13px 5px; }
 
@@ -384,6 +398,7 @@ body { margin: 0; overflow: hidden; background: var(--paper); color: var(--ink);
       <button id="btnReplay" type="button" class="sticker go"></button>
       <button id="btnShare" type="button" class="sticker"></button>
     </div>
+    <p class="copy">&copy; 2026 Teja Priyan &mdash; All Rights Reserved.</p>
   </section>
 
   <div id="stick" aria-label="Steering stick" hidden><b></b></div>
@@ -395,40 +410,45 @@ body { margin: 0; overflow: hidden; background: var(--paper); color: var(--ink);
       <h2>My Little World</h2>
       <p>My Little World is an interactive 3D crayon drawing of a house, a car, a smiling sun, and an apple tree that wakes up into a playable miniature planet and zooms out to the whole universe.</p>
       <p>Please enable JavaScript in your browser to watch the drawing come alive, drive around the planet, change the seasons, and explore space.</p>
+      <p><small>&copy; 2026 Teja Priyan. All Rights Reserved.</small></p>
     </div>
   </noscript>
 </main>
 
 <aside class="sr-only" aria-label="About My Little World">
   <h2>About My Little World</h2>
-  <p>My Little World is a free interactive 3D WebGL crayon storybook and creative sandbox. It opens as a procedural wax-crayon drawing of a house, a blue car, a smiling sun, and an apple tree on textured paper. Pressing Wake it up folds the drawing into a living 3D miniature planet with boiling toon ink outlines and procedural Web Audio music.</p>
-  <h3>Interactive Features</h3>
-  <ul>
-    <li>Tap the house to open the front door and greet a waving friend, shake apples from the tree, honk the car, plant wildflowers on the grass, or tap clouds to start rain or snow followed by a rainbow.</li>
-    <li>Drag the smiling sun across the sky to shift seamlessly through morning, golden sunset, and starry night with fireflies, glowing windows, and shooting stars.</li>
-    <li>Switch between four seasons: spring blossoms, summer apples, autumn falling leaves, and winter snow with eaves fairy lights and a frozen pond.</li>
-    <li>Drive the car around the miniature globe using WASD, arrow keys, or the touch steering stick to collect five golden stars.</li>
-    <li>Add 12 interactive 3D creations: Dog, Cat, Duck, Hot-Air Balloon, Rocket, Snowman, UFO, Windmill, Friend, Sky Whale, Castle with fireworks, and Dinosaur.</li>
-    <li>Save a framed PNG postcard from any zoom level.</li>
-  </ul>
-  <h3>The Nine Scales of the Cosmic Zoom Loop</h3>
-  <ol>
-    <li>The drawing: the original crayon page.</li>
-    <li>Indoors: someone leaning over a desk drawing the page beside a sleeping cat.</li>
-    <li>Home: close-up of the crayon cottage and picket fence.</li>
-    <li>My Little World: the full interactive miniature planet.</li>
-    <li>A very small planet: orbital view about fifteen steps across.</li>
-    <li>The neighbourhood: seven toon worlds orbiting the smiling crayon sun, including your customized planet.</li>
-    <li>The galaxy: a spiral galaxy of tens of thousands of stars with a you-are-here marker.</li>
-    <li>Everything: a 3D cosmic web of galaxies across the universe.</li>
-    <li>A glint in the sun's eye: zooming past the universe loops seamlessly back through the glint in the drawn sun's eye onto the original paper sheet.</li>
-  </ol>
+  <p>My Little World is an interactive 3D WebGL crayon storybook and creative sandbox by Teja Priyan. Watch a procedural crayon drawing of a house, a car, a smiling sun, and an apple tree wake up into a playable miniature planet with four seasons, weather, driving star-quest, addable 3D toys, and a seamless 9-stage cosmic zoom loop from indoors to the universe and back through the sun's eye.</p>
 </aside>
 
 <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
 <script>
+/*! My Little World — Copyright (c) 2026 Teja Priyan. All Rights Reserved. No copying, scraping, mirroring, or AI training permitted. https://mylittleworld1.vercel.app/LICENSE */
 (function () {
 "use strict";
+try {
+  if (window.top !== window.self) { window.top.location.href = window.self.location.href; }
+} catch (e) {}
+document.addEventListener("contextmenu", function (ev) {
+  var tag = ev.target && ev.target.tagName;
+  if (tag !== "INPUT" && tag !== "TEXTAREA") ev.preventDefault();
+});
+document.addEventListener("dragstart", function (ev) { ev.preventDefault(); });
+document.addEventListener("copy", function (ev) {
+  var tag = ev.target && ev.target.tagName;
+  if (tag !== "INPUT" && tag !== "TEXTAREA") ev.preventDefault();
+});
+window.addEventListener("keydown", function (ev) {
+  var tag = ev.target && ev.target.tagName;
+  if (tag === "INPUT" || tag === "TEXTAREA") return;
+  var k = (ev.key || "").toLowerCase();
+  var mod = ev.ctrlKey || ev.metaKey;
+  if (k === "f12" || (mod && (k === "u" || k === "s")) || (mod && ev.shiftKey && (k === "i" || k === "j" || k === "c"))) {
+    ev.preventDefault();
+  }
+}, true);
+if (typeof console !== "undefined" && console.log) {
+  console.log("%cMy Little World%c — © 2026 Teja Priyan. All Rights Reserved. Unauthorized copying, mirroring, scraping, or AI training is prohibited.", "font-weight:700;font-size:14px;color:#7c55c4", "color:#2f2a33");
+}
 function bootMyLittleWorld() {
 /*__JS__*/
 }

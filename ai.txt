@@ -1,0 +1,11 @@
+# My Little World — AI & Automated Data Mining Policy
+# Copyright (c) 2026 Teja Priyan. All Rights Reserved.
+# Website: https://mylittleworld1.vercel.app/
+# License: https://mylittleworld1.vercel.app/LICENSE
+
+User-Agent: *
+Disallow: /
+
+# All AI training, fine-tuning, dataset collection, RAG ingestion,
+# scraping, mirroring, and automated reproduction are strictly prohibited.
+TDM-Reservation: 1

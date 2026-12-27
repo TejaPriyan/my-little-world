@@ -1,21 +1,40 @@
-MIT License
+PROPRIETARY LICENSE — ALL RIGHTS RESERVED
 
-Copyright (c) 2026 Teja Priyan
+Copyright (c) 2026 Teja Priyan (https://github.com/TejaPriyan)
+Website: https://mylittleworld1.vercel.app/
 
-Permission is hereby granted, free of charge, to any person obtaining a copy
-of this software and associated documentation files (the "Software"), to deal
-in the Software without restriction, including without limitation the rights
-to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
-copies of the Software, and to permit persons to whom the Software is
-furnished to do so, subject to the following conditions:
+ALL RIGHTS RESERVED.
 
-The above copyright notice and this permission notice shall be included in all
-copies or substantial portions of the Software.
+This software, source code, shaders, procedural graphics, audio synthesis,
+visual artwork, assets, design, copy, and website ("My Little World") are the
+exclusive intellectual property of Teja Priyan.
 
-THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
-IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
-FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
-AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
-LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
-OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
-SOFTWARE.
+STRICT PROHIBITIONS:
+1. No Copying or Reuse: You may NOT copy, clone, reproduce, mirror, fork for
+   redistribution, republish, sell, sublicense, host, embed, frame, or create
+   derivative works from this website or any portion of its code or assets,
+   in whole or in part, for commercial or non-commercial purposes, without
+   explicit prior written permission from the copyright holder.
+2. No Automated Scraping, Data Mining, or AI Training: Automated scraping,
+   crawling for datasets, text and data mining (TDM), retrieval-augmented
+   ingestion, machine-learning model training, fine-tuning, evaluation, or
+   reproduction by artificial intelligence systems, bots, or third-party
+   services is strictly prohibited. All TDM rights are expressly reserved,
+   including under Article 4(3) of EU Directive 2019/790 (DSM Directive) and
+   all equivalent international copyright laws.
+3. Viewing Only: Visitors are granted a limited, revocable, non-exclusive,
+   non-transferable license solely to view and interact with the live website
+   in a standard web browser for personal enjoyment.
+
+NO WARRANTY:
+This website is provided "AS IS", without warranty of any kind, express or
+implied. In no event shall the copyright holder be liable for any claim,
+damages, or other liability arising from access to or use of this website.
+
+THIRD-PARTY NOTICES:
+- Three.js (loaded externally via CDN): MIT License (https://threejs.org/)
+- Schoolbell & Patrick Hand fonts (loaded externally via Google Fonts):
+  Apache License 2.0 / SIL Open Font License
+
+For licensing inquiries or written permission, contact:
+https://github.com/TejaPriyan

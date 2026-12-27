@@ -2,7 +2,7 @@
 
 A child's crayon drawing that draws itself stroke by stroke, wakes up into a tiny playable 3D planet you can drive around, and zooms out to the whole universe before looping seamlessly back through the sun's eye.
 
-**[Play My Little World Live](https://tejapriyan.github.io/my-little-world/)**
+**[Play My Little World Live — https://mylittleworld1.vercel.app/](https://mylittleworld1.vercel.app/)**
 
 ![My Little World preview](og-image.png)
 
@@ -15,7 +15,7 @@ A child's crayon drawing that draws itself stroke by stroke, wakes up into a tin
 - **12 Addable 3D Toys** — Place a dog, cat, duck, hot-air balloon, rocket, snowman, UFO, windmill, friend, sky whale, fireworks castle, and dinosaur — saved locally in your browser.
 - **9-Scale Cosmic Zoom Loop** — Travel from the drawing and an artist's desk to your planet, a 7-world solar system (showing your live customized planet), a 30,000-star galaxy, the cosmic web of galaxies, and right back through the glint in the sun's eye.
 - **Zero-Asset Procedural Audio** — Synthesized music box, birds, crickets, rain, car engine, and playful sound effects generated in real time via Web Audio API.
-- **Postcards & Sharing** — Capture a framed PNG postcard from any view (`P`) or share your little world with friends.
+- **Postcards & Sharing** — Capture a framed PNG postcard from any view (`P`) or share the live link with friends.
 
 ## Controls & Shortcuts
 
@@ -35,43 +35,16 @@ A child's crayon drawing that draws itself stroke by stroke, wakes up into a tin
 | Save postcard | Top-right postcard button | `P` |
 | Help / Replay / Share | Top-right `?` button | `?` |
 
-## Build & Run Locally
+## Security, Anti-Copying & AI Opt-Out
 
-Open `index.html` directly in any modern browser, or serve locally:
+- **HTTP Security Headers (`vercel.json`):** Strict `Content-Security-Policy` (`frame-ancestors 'none'`), HSTS preload, `X-Frame-Options: DENY`, `X-Content-Type-Options: nosniff`, `Referrer-Policy`, `Permissions-Policy`, `COOP`/`CORP`, and direct blocking of `/src/*` and `/build.py`.
+- **AI & Scraper Blocking:** Explicit opt-out across [`robots.txt`](robots.txt), [`ai.txt`](ai.txt), [`.well-known/tdmrep.json`](.well-known/tdmrep.json), `X-Robots-Tag: noai, noimageai`, `TDM-Reservation: 1`, and HTML `<meta name="robots" content="..., noai, noimageai">`.
+- **Security Policy:** See [`SECURITY.md`](SECURITY.md) and [`.well-known/security.txt`](.well-known/security.txt).
 
-```bash
-python -m http.server 8000
-```
+## Copyright & License
 
-After editing files inside `src/`, rebuild the standalone `index.html`:
+**Copyright © 2026 Teja Priyan. All Rights Reserved.**
 
-```bash
-python build.py
-```
+This project, its source code, artwork, shaders, audio synthesis, and live website ([https://mylittleworld1.vercel.app/](https://mylittleworld1.vercel.app/)) are proprietary. **No copying, redistribution, mirroring, scraping, or AI/ML training is permitted** without explicit prior written permission from the author. See [`LICENSE`](LICENSE) for full legal terms.
 
-## Project Structure
-
-| File / Folder | Purpose |
-|---|---|
-| `index.html` | Compiled single-file production bundle built from `src/` |
-| `src/page.html` | Layout, crayon-sticker CSS, SEO/GEO JSON-LD, Three.js loader with CDN fallback |
-| `src/00-util.js` | Helpers, deterministic RNG, easing curves, timers, and shared state |
-| `src/10-crayon.js` | Procedural wax-crayon engine, indoor room scene, and sun's-eye zoom |
-| `src/20-engine.js` | Three.js WebGL setup, toon shading, boiling ink outlines, GPU disposal, context-loss recovery |
-| `src/30-planet.js` | Paper-to-planet deformation mesh, road, pond, fence, flowers, and grass |
-| `src/31-home.js` | Interactive 3D house, seasonal apple tree, and spherical-surface car |
-| `src/32-sky.js` | Sun, moon, stars, clouds, rain/snow, rainbow, fireflies, butterflies, birds, fireworks |
-| `src/33-things.js` | 12 interactive 3D creations with `localStorage` persistence and 5-star driving quest |
-| `src/40-space.js` | Solar system (live planet sync), spiral galaxy, and cosmic web with interactive orbit drag |
-| `src/50-sound.js` | Real-time Web Audio synthesizer with automatic background-tab pause |
-| `src/60-ui.js` | Sticker toolbar, zoom ladder, toy picker, help/replay/share dialog, and composite postcard exporter |
-| `src/90-main.js` | Camera choreography, controls, wake-up transition, and main render loop |
-| `build.py` | Bundles `src/` into `index.html` |
-| `robots.txt`, `sitemap.xml` | Search engine & AI crawler indexing directives |
-| `llms.txt`, `llms-full.txt` | Generative Engine Optimization (GEO) context files for LLMs & AI search |
-| `manifest.webmanifest`, `og-image.png`, `icon-*.png` | PWA manifest and social preview assets |
-
-## Credits & License
-
-- Built with [Three.js](https://threejs.org) (MIT License) and the [Schoolbell](https://fonts.google.com/specimen/Schoolbell) & [Patrick Hand](https://fonts.google.com/specimen/Patrick+Hand) fonts from Google Fonts.
-- Licensed under the [MIT License](LICENSE).
+Third-party external dependencies loaded via CDN: [Three.js](https://threejs.org) (MIT) and [Schoolbell](https://fonts.google.com/specimen/Schoolbell) & [Patrick Hand](https://fonts.google.com/specimen/Patrick+Hand) via Google Fonts.
